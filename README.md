@@ -67,7 +67,7 @@ pip install -r requirements.txt
 
 1. **Clonar el repositorio**
    ```bash
-   git clone https://github.com/Carlos-HC/Sports-Analytics-Using-Deep-Learning'
+   git clone https://github.com/Carlos-HC/Sports-Analytics-Using-Deep-Learning
    ```
 
 2. **Subir a Google Drive** y abrir `SportsAnalytics.ipynb` en Colab.
